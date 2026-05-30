@@ -1,0 +1,5 @@
+# Game run artifacts (numbered run directories)
+/[0-9][0-9][0-9]/
+
+# OS / editor
+.DS_Store
